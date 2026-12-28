@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "message_id": { "type": "integer" },
+        "text_content": { "type": "string" },
+        "is_edited": { "type": "boolean" },
+        "views_count": { "type": "integer" },
+        "is_pinned": { "type": "boolean" },
+        "reply_to_message_id": { "type": ["integer", "null"] }
+      },
+      "required": ["message_id", "text_content"]
+    },
+    {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "message_id": { "type": "integer" },
+          "text_content": { "type": "string" },
+          "is_edited": { "type": "boolean" },
+          "views_count": { "type": "integer" },
+          "is_pinned": { "type": "boolean" },
+          "reply_to_message_id": { "type": ["integer", "null"] }
+        },
+        "required": ["message_id", "text_content"]
+      }
+    }
+  ]
+}

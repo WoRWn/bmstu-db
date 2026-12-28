@@ -1,0 +1,1001 @@
+message_id,text_content,is_edited,views_count,is_pinned,reply_to_message_id
+1,Hey how are you doing?,false,1205,false,
+2,Don't forget about the meeting tomorrow,false,695,false,
+3,Send me the file please,false,8049,false,
+4,I checked everything looks good,true,2881,false,
+5,Let's discuss it later,false,7304,false,
+6,Thank you so much!,false,1929,false,
+7,Where are you?,false,7962,false,
+8,I'm on my way,false,7927,false,
+9,Ok deal,false,198,false,
+10,What's new?,false,3616,false,
+11,I need to think about it,false,7486,false,
+12,I totally agree,false,367,false,
+13,That was funny,true,5668,false,
+14,Call me back,false,8231,false,2
+15,Check the attachment,false,4916,false,
+16,I'm on vacation until Friday,false,1373,false,
+17,Reminder: deadline is tomorrow,false,6224,false,
+18,Who's going to lunch?,false,9340,false,15
+19,Can't talk right now,false,4591,false,
+20,Send the link again please,false,1634,false,
+21,Everything is ready check it,false,422,false,
+22,I have questions about the project,false,8705,false,
+23,Let's have a call tonight,false,1682,false,
+24,I didn't get your message,false,1512,false,1
+25,Have a nice day!,false,7436,false,10
+26,By the way how was your weekend?,false,1013,false,
+27,Listen I need your help,false,2512,false,
+28,In short the project is done,true,6336,false,
+29,Actually I disagree,false,2673,false,
+30,Honestly I forgot,false,2326,false,
+31,Did you see the news?,false,3972,false,
+32,Let me know when you're free,false,2380,false,1
+33,This is important,false,4219,false,
+34,I'll be there in 10 minutes,false,7134,false,
+35,The report is ready,false,5873,false,
+36,Can you send it again?,false,7961,false,
+37,Sure no problem,false,1516,false,
+38,I'll check and get back to you,false,4487,false,
+39,What time works for you?,false,7377,false,
+40,Let's meet at the office,false,6944,false,
+41,Great idea!,false,8761,false,14
+42,I'm not sure about that,false,5114,false,
+43,That sounds good to me,false,5740,false,42
+44,We need to talk,false,7811,false,23
+45,Sorry I'm late,false,7369,false,
+46,No worries,false,999,false,
+47,I'll handle it,false,4381,false,
+48,Thanks for letting me know,false,7570,false,32
+49,See you soon,false,6717,false,
+50,Take care!,false,7589,false,
+51,How's the family?,false,4383,false,
+52,Long time no see,false,1353,false,
+53,What happened?,true,1252,false,
+54,I'm really busy today,false,415,false,9
+55,Let's catch up later,false,7606,false,
+56,I miss you,false,272,false,
+57,You're the best,false,3157,false,55
+58,I owe you one,false,5720,false,
+59,Congratulations!,false,8434,false,
+60,Happy birthday!,false,540,false,
+61,Good luck!,false,5892,false,
+62,Get well soon,false,3409,false,
+63,Safe travels,false,9340,false,26
+64,Welcome back,false,7253,false,
+65,Long time no talk,false,8311,false,27
+66,How did it go?,false,4957,false,6
+67,Any updates?,false,8706,false,
+68,I'm waiting for your reply,false,1212,false,
+69,Just checking in,false,6184,false,34
+70,Everything ok?,false,7682,false,16
+71,Need anything?,false,1337,false,
+72,Let me know,false,4446,false,
+73,I'm here if you need me,false,7299,false,
+74,Don't hesitate to ask,false,8981,false,
+75,We're in this together,false,6981,false,
+76,You can count on me,false,3887,false,
+77,I got your back,false,6534,false,
+78,That's what friends are for,false,5924,false,60
+79,Anytime,false,3592,false,
+80,No problem at all,false,2648,false,2
+81,Glad to help,false,4662,false,55
+82,My pleasure,false,9134,false,61
+83,Happy to hear that,false,4375,false,
+84,Sounds like a plan,false,7981,false,
+85,Count me in,false,8352,false,
+86,I'm in,false,2717,false,
+87,Let's do it,false,5631,false,
+88,I'm ready when you are,false,9112,false,
+89,On my way,false,6681,false,
+90,Almost there,false,5966,false,
+91,Just arrived,false,3876,false,
+92,Running late sorry,false,6892,false,
+93,Be there in 5,false,8630,false,7
+94,Traffic is terrible,false,4389,false,
+95,Take your time,false,5661,false,19
+96,No rush,false,6746,false,
+97,I'll wait,false,3159,false,57
+98,Let me know when you arrive,false,5445,false,8
+99,Text me when you're free,false,1966,false,
+100,Call me when you can,false,2355,false,95
+101,Can we reschedule?,false,4280,false,6
+102,Something came up,false,2097,false,
+103,I'll explain later,false,8413,false,95
+104,It's complicated,true,8823,false,
+105,Long story short,false,2281,false,
+106,Anyway let's move on,false,7889,false,17
+107,Back to work,false,1142,false,
+108,Talk later,false,1352,false,
+109,Bye for now,false,3068,false,92
+110,See you tomorrow,false,1075,false,
+111,Good night,false,5265,false,
+112,Sweet dreams,false,7375,false,55
+113,Have a great weekend,false,2815,false,
+114,Enjoy your vacation,false,1460,false,
+115,Have fun!,false,948,false,
+116,Be safe,false,9003,false,
+117,Stay healthy,false,3163,false,
+118,Take it easy,false,8542,false,
+119,Don't work too hard,false,9350,false,113
+120,Relax a bit,false,3322,false,90
+121,You deserve a break,false,2915,false,113
+122,Treat yourself,false,6223,false,
+123,You earned it,false,8698,false,
+124,Proud of you,false,9856,false,100
+125,Well done,false,7749,false,
+126,Great job,false,6910,false,108
+127,Amazing work,false,8573,false,
+128,Impressive,false,9407,false,
+129,Keep it up,false,1041,false,
+130,You're doing great,false,6126,false,
+131,Almost there keep going,false,3701,false,
+132,Don't give up,false,8884,false,32
+133,You can do it,false,8459,false,55
+134,Believe in yourself,false,1927,false,75
+135,Stay focused,false,8243,false,
+136,One step at a time,false,9160,false,
+137,Progress not perfection,false,9732,false,
+138,Small steps matter,false,761,false,
+139,Every day counts,false,3760,false,
+140,Make it happen,false,96,false,
+141,Just do it,false,6258,false,
+142,Go for it,false,55,false,
+143,You got this,false,489,false,24
+144,We believe in you,false,5475,false,
+145,Rooting for you,false,1741,false,43
+146,Cheering you on,false,7893,false,
+147,Sending good vibes,false,6005,false,
+148,Thinking of you,false,520,false,62
+149,Wishing you the best,false,7034,false,33
+150,All the best,false,4831,false,
+151,Hope all is well,false,6994,false,141
+152,Take care of yourself,false,6668,false,130
+153,Stay in touch,false,855,false,
+154,Don't be a stranger,false,1592,false,117
+155,Keep in touch,false,5391,false,124
+156,Write soon,false,1372,false,
+157,Miss chatting with you,false,5092,false,
+158,It was nice talking,false,3149,false,
+159,Let's do this again,false,1131,false,53
+160,Same time next week?,false,7264,false,
+161,Works for me,false,2039,false,
+162,Perfect,false,9554,false,
+163,Excellent,false,3184,false,130
+164,Fantastic,false,5396,false,78
+165,Wonderful,false,6830,false,
+166,Brilliant,false,3490,false,156
+167,Superb,false,5955,false,
+168,Outstanding,false,3447,false,
+169,Incredible,false,9721,false,46
+170,Unbelievable,false,6070,false,
+171,No way!,false,2469,false,27
+172,Really?,false,4275,false,
+173,Are you serious?,true,5317,false,
+174,You're kidding,false,5869,false,
+175,I can't believe it,false,3942,false,
+176,That's crazy,false,2301,false,
+177,Wow,false,9746,false,127
+178,Amazing,false,118,false,
+179,So cool,false,2769,false,124
+180,Awesome,false,1341,false,
+181,Epic,false,3229,false,
+182,Legendary,false,1262,false,162
+183,Historic,false,3627,false,173
+184,Mind blowing,false,8917,false,
+185,Speechless,false,2454,false,
+186,No words,false,401,false,
+187,I'm impressed,false,2265,false,
+188,Truly remarkable,false,9136,false,
+189,Exceptional,false,3264,false,
+190,Top notch,false,2803,false,139
+191,First class,false,7121,false,
+192,Premium quality,false,6434,false,
+193,High standard,false,673,false,18
+194,Well made,false,9203,false,
+195,Crafted perfectly,false,7079,false,
+196,Attention to detail,false,7969,false,118
+197,Thoughtful,false,5730,false,23
+198,Careful work,false,3532,false,61
+199,Precise,false,5915,false,
+200,Accurate,false,9716,false,
+201,On point,false,4854,false,
+202,Right on,false,7357,false,
+203,Exactly,false,689,false,105
+204,Precisely,false,7453,false,
+205,Correct,false,5401,false,
+206,True,false,5754,false,
+207,Indeed,false,370,false,
+208,Absolutely,false,8409,false,43
+209,Definitely,false,6763,false,
+210,Certainly,false,3094,false,
+211,Of course,false,6846,false,139
+212,Naturally,false,1015,false,
+213,Obviously,false,7205,false,
+214,Clearly,false,2312,false,
+215,Evidently,false,9957,false,208
+216,Apparently,false,6728,false,
+217,Seemingly,false,8763,false,11
+218,Supposedly,false,46,false,
+219,Allegedly,false,4292,false,
+220,Reportedly,false,6405,false,197
+221,According to sources,false,2400,false,81
+222,Rumor has it,false,2358,false,
+223,They say,false,5518,false,50
+224,People say,false,2335,false,223
+225,Word on the street,false,9514,false,
+226,I heard,false,9250,false,41
+227,I was told,false,553,false,
+228,Someone mentioned,false,2012,false,
+229,A little bird told me,false,718,false,
+230,Just between us,false,2223,false,
+231,Keep it secret,false,3243,false,
+232,Don't tell anyone,false,8306,false,
+233,Our little secret,false,4472,false,12
+234,Mum's the word,false,7960,false,38
+235,Silent as a mouse,false,1439,false,
+236,Not a peep,false,7123,false,
+237,Zip it,false,8692,false,191
+238,Quiet please,false,6654,false,
+239,Shh,false,1923,false,
+240,Hush,false,4890,false,
+241,Be quiet,false,5281,false,
+242,Lower your voice,false,3099,false,
+243,Whisper,false,3036,false,
+244,Speak softly,false,7450,false,87
+245,Talk quietly,false,2287,false,
+246,Don't shout,false,9449,false,
+247,Calm down,false,264,false,
+248,Relax,false,3373,false,
+249,Breathe,false,7935,false,171
+250,Take a deep breath,false,6902,false,
+251,Everything will be fine,false,1141,false,47
+252,It's going to be ok,false,4496,false,
+253,Don't worry,false,4704,false,
+254,No stress,false,1907,false,
+255,All good,false,1444,false,124
+256,It's fine,false,9892,false,97
+257,No big deal,false,8806,false,
+258,Not a problem,false,1265,false,
+259,Don't mention it,false,9261,false,
+260,You're welcome,false,5215,false,107
+261,Glad I could help,false,5467,false,237
+262,Happy to assist,false,7466,false,
+263,At your service,false,627,false,
+264,Here to help,false,74,false,
+265,Always available,false,8952,false,
+266,Just ask,false,2157,false,
+267,Feel free,false,289,false,
+268,No need to ask,false,8251,false,74
+269,Consider it done,false,1389,false,
+270,Already on it,false,715,false,98
+271,Working on it,false,6042,false,247
+272,In progress,false,8438,false,26
+273,Almost done,false,3183,false,
+274,Finishing up,false,519,false,213
+275,Just a moment,false,4027,false,
+276,One second,false,6773,false,
+277,Hang on,false,2869,false,268
+278,Wait a bit,false,3008,false,
+279,Patience,false,143,false,
+280,Give me time,false,4649,false,
+281,Let me check,false,9095,false,206
+282,I'll verify,false,4841,false,
+283,Let me confirm,false,710,false,
+284,Double checking,false,6558,false,36
+285,Reviewing now,false,3029,false,
+286,Looking into it,false,9817,false,
+287,Investigating,false,2905,false,
+288,On the case,false,913,false,
+289,Solving it,false,4805,false,
+290,Fixing it,false,367,false,
+291,Resolved,false,5972,false,
+292,Done,false,8195,false,
+293,Complete,true,1907,false,
+294,Finished,false,4574,false,
+295,Closed,false,463,false,
+296,Handled,false,6156,false,
+297,Taken care of,false,4706,false,
+298,Sorted,false,5606,false,
+299,Dealt with,false,3371,false,
+300,Managed,false,2061,false,
+301,Everything under control,false,1760,false,257
+302,No issues,false,3774,false,
+303,All clear,false,6069,false,297
+304,Smooth sailing,false,7885,false,
+305,Cruising,false,9325,false,
+306,On track,false,4705,false,
+307,On schedule,false,2086,false,
+308,Ahead of time,false,4549,false,
+309,Right on time,false,2312,false,
+310,Just in time,false,3566,false,
+311,Perfect timing,false,5072,false,
+312,Nice timing,false,3244,false,38
+313,Great timing,false,8992,false,
+314,Couldn't be better,false,7318,false,11
+315,Ideal,false,7459,false,176
+316,Optimal,false,9444,false,23
+317,Best case,false,5732,false,215
+318,Ideal scenario,false,5411,false,128
+319,Dream come true,false,9707,false,
+320,Wish granted,false,7247,false,
+321,Miracle,false,4671,false,
+322,Magic,false,8248,false,
+323,Enchanted,false,4009,false,231
+324,Charmed,false,327,false,
+325,Blessed,false,5541,false,
+326,Lucky,false,2080,false,
+327,Fortunate,false,1422,false,
+328,Favored,false,9510,false,
+329,Chosen,false,6359,false,
+330,Special,false,2353,false,85
+331,Unique,false,1972,false,296
+332,Rare,false,8363,false,
+333,Precious,false,5562,false,302
+334,Valuable,false,686,false,
+335,Treasured,false,2444,false,
+336,Cherished,false,8241,false,
+337,Adored,false,7480,false,
+338,Loved,false,9385,false,
+339,Beloved,false,3811,false,6
+340,Dear,false,5112,false,
+341,Sweet,false,9079,false,69
+342,Kind,false,3751,false,151
+343,Gentle,false,2051,false,
+344,Caring,false,3142,false,
+345,Warm,false,6388,false,
+346,Friendly,false,8665,false,
+347,Welcome,false,9672,false,265
+348,Inviting,false,6446,false,
+349,Cozy,false,5652,false,
+350,Comfortable,false,2370,false,
+351,Relaxing,false,2076,false,
+352,Peaceful,false,3106,false,
+353,Calm,false,1135,false,
+354,Serene,false,9781,false,
+355,Tranquil,false,993,false,
+356,Quiet,false,159,false,
+357,Silent,false,7234,false,
+358,Still,false,4882,false,
+359,Motionless,false,7906,false,
+360,Frozen,false,9802,false,
+361,Stopped,false,1055,false,
+362,Halted,false,9852,false,
+363,Paused,false,8287,false,
+364,Break,false,9360,false,335
+365,Intermission,false,2720,false,
+366,Respite,false,2042,false,
+367,Rest,false,2850,false,
+368,Pause,false,7469,false,295
+369,Breather,false,9046,false,276
+370,Time out,false,4123,false,
+371,Timeout,false,9808,false,169
+372,Suspended,false,1034,false,105
+373,Hold,false,8505,false,323
+374,On hold,false,3440,false,
+375,Waiting,false,8133,false,
+376,Pending,false,5800,false,205
+377,Queued,false,700,false,372
+378,Lined up,false,4944,false,
+379,In line,false,285,false,
+380,Next in line,false,2038,false,379
+381,Upcoming,false,5268,false,
+382,Coming soon,false,3442,false,
+383,Approaching,false,9022,false,
+384,Nearing,false,1762,false,58
+385,Close,false,4165,false,
+386,Almost,false,504,false,57
+387,Nearly,false,6672,false,
+388,Practically,false,182,false,
+389,Virtually,false,9461,false,228
+390,Essentially,false,2118,false,
+391,Basically,false,1455,false,290
+392,Fundamentally,false,6681,false,210
+393,At heart,false,9821,false,107
+394,Deep down,false,7847,false,81
+395,In essence,false,1874,false,
+396,In nature,false,4028,false,36
+397,By definition,false,9023,false,
+398,Technically,false,5455,false,
+399,Strictly speaking,false,615,false,
+400,To be precise,false,3835,false,
+401,More accurately,false,3578,false,21
+402,Better yet,false,2924,false,156
+403,Even better,false,7568,false,222
+404,Much better,false,1395,false,7
+405,Way better,false,5340,false,
+406,Far better,false,7699,false,119
+407,Considerably better,false,5529,false,340
+408,Significantly better,false,3131,false,
+409,Substantially better,false,4450,false,407
+410,Noticeably better,false,1405,false,
+411,Clearly better,false,8988,false,1
+412,Obviously better,false,3439,false,
+413,Undeniably better,false,451,false,
+414,Unquestionably better,false,188,false,
+415,Indisputably better,false,8059,false,
+416,Without a doubt better,false,3453,false,
+417,Hands down better,false,168,false,
+418,By far better,false,4521,false,
+419,Easily better,false,4512,false,75
+420,Simply better,false,6803,false,176
+421,Just better,false,6209,false,381
+422,Plain better,false,1733,false,
+423,Straight up better,false,2890,false,
+424,Flat out better,false,1477,false,
+425,Period better,false,9519,false,94
+426,End of story,false,3264,false,
+427,Case closed,false,1919,false,307
+428,Final answer,false,8386,false,
+429,Definitive,false,269,false,
+430,Conclusive,false,2409,false,196
+431,Decisive,false,4677,false,357
+432,Authoritative,false,7153,false,232
+433,Official,false,9899,false,
+434,Formal,false,1267,false,271
+435,Ceremonial,false,7633,false,366
+436,Ritual,false,2036,false,
+437,Traditional,false,3245,false,
+438,Customary,false,8714,false,
+439,Conventional,false,7779,false,
+440,Standard,false,8371,false,
+441,Normal,false,4773,false,
+442,Regular,false,5139,false,
+443,Usual,false,5163,false,300
+444,Typical,false,1414,false,
+445,Common,false,6576,false,
+446,Ordinary,false,5213,false,
+447,Everyday,false,6785,false,
+448,Routine,false,7062,false,
+449,Habitual,false,703,false,
+450,Accustomed,false,983,false,
+451,Familiar,false,2687,false,
+452,Recognizable,false,2585,false,
+453,Known,false,5724,false,
+454,Established,false,6347,false,
+455,Proven,false,4909,false,
+456,Tested,false,8949,false,
+457,Tried,false,373,false,
+458,Trusted,false,7840,false,
+459,Reliable,false,3980,false,
+460,Dependable,false,1129,false,217
+461,Consistent,false,6706,false,
+462,Steady,false,5519,false,
+463,Stable,false,9595,false,
+464,Solid,false,7934,false,317
+465,Firm,false,4566,false,
+466,Strong,false,2935,false,
+467,Powerful,false,2410,false,164
+468,Mighty,false,832,false,
+469,Forceful,false,3832,false,440
+470,Intense,false,8600,false,
+471,Fierce,false,1457,false,
+472,Savage,false,8807,false,
+473,Wild,false,2880,false,308
+474,Untamed,false,4655,false,
+475,Free,false,2690,false,299
+476,Liberated,false,7102,false,320
+477,Released,false,5121,false,287
+478,Unleashed,false,4498,false,
+479,Unchained,false,7603,false,
+480,Unrestricted,false,6077,false,
+481,Unlimited,false,7851,false,
+482,Boundless,false,1553,false,423
+483,Endless,false,8183,false,444
+484,Infinite,false,6002,false,
+485,Eternal,false,874,false,
+486,Timeless,false,9020,false,
+487,Ageless,false,9993,false,86
+488,Immortal,false,2333,false,
+489,Undying,false,8371,false,
+490,Everlasting,false,6518,false,
+491,Perpetual,false,984,false,
+492,Continuous,false,4975,false,
+493,Constant,false,6996,false,224
+494,Ceaseless,false,9329,false,
+495,Incessant,false,4982,false,293
+496,Relentless,false,1563,false,
+497,Unstoppable,false,4596,false,
+498,Unbeatable,false,6371,false,484
+499,Invincible,false,7838,false,
+500,Indomitable,false,6147,false,313
+501,Unconquerable,false,9371,false,
+502,Unshakeable,false,6452,false,313
+503,Unyielding,false,325,false,
+504,Unbending,false,4686,false,
+505,Inflexible,false,5447,false,
+506,Rigid,false,6280,false,171
+507,Stiff,false,4344,false,
+508,Hard,false,2307,false,94
+509,Tough,false,7666,false,
+510,Durable,false,6634,false,
+511,Resilient,false,8788,false,
+512,Hardy,false,7560,false,
+513,Rugged,false,4359,false,
+514,Sturdy,false,4298,false,
+515,Robust,false,6660,false,
+516,Vigorous,false,8902,false,
+517,Energetic,false,3744,false,
+518,Dynamic,false,9788,false,
+519,Active,false,4744,false,
+520,Lively,false,4944,false,
+521,Vibrant,false,7882,false,
+522,Spirited,false,9423,false,248
+523,Animated,false,8103,false,
+524,Enthusiastic,false,5215,false,
+525,Passionate,false,651,false,
+526,Ardent,false,3375,false,
+527,Fervent,false,7689,false,
+528,Zealous,false,1160,false,
+529,Devoted,false,991,false,
+530,Dedicated,false,4406,false,
+531,Committed,false,1202,false,
+532,Loyal,false,4394,false,
+533,Faithful,false,3370,false,
+534,True blue,false,8445,false,402
+535,Steadfast,false,4921,false,284
+536,Unwavering,false,7555,false,
+537,Resolute,false,314,false,257
+538,Determined,false,7023,false,
+539,Decided,false,7162,false,
+540,Resolved,false,6710,false,
+541,Purposeful,false,752,false,
+542,Intentional,false,4687,false,
+543,Deliberate,false,4045,false,67
+544,Planned,false,4656,false,
+545,Calculated,false,4431,false,
+546,Measured,false,5108,false,
+547,Strategic,false,1249,false,148
+548,Tactical,false,9948,false,378
+549,Methodical,false,7066,false,
+550,Systematic,false,9764,false,
+551,Organized,false,2053,false,
+552,Orderly,false,1440,false,
+553,Neat,false,1548,false,
+554,Tidy,false,1405,false,
+555,Clean,false,8600,false,
+556,Spotless,false,3554,false,
+557,Immaculate,false,4238,false,
+558,Pristine,false,5412,false,
+559,Flawless,false,4019,false,
+560,Perfect,false,7880,false,
+561,Impeccable,false,4377,false,
+562,Faultless,false,3742,false,
+563,Error free,false,5169,false,489
+564,Bug free,false,3445,false,
+565,Clean code,false,6881,false,
+566,Well written,false,3632,false,
+567,Elegant,false,7482,false,
+568,Beautiful,false,7197,false,
+569,Gorgeous,false,7978,false,
+570,Stunning,false,3515,false,491
+571,Breathtaking,false,9369,false,245
+572,Awe inspiring,false,3222,false,254
+573,Magnificent,false,1661,false,
+574,Splendid,false,6103,false,
+575,Grand,false,9487,false,
+576,Impressive,false,1038,false,
+577,Majestic,false,5627,false,390
+578,Regal,false,2054,false,
+579,Royal,false,8743,false,478
+580,Noble,false,8090,false,
+581,Dignified,false,8850,false,
+582,Distinguished,false,8966,false,
+583,Eminent,false,7881,false,326
+584,Renowned,false,7598,false,
+585,Famous,false,2277,false,516
+586,Celebrated,false,4386,false,
+587,Acclaimed,false,71,false,
+588,Applauded,false,8581,false,
+589,Praised,false,6381,false,241
+590,Lauded,false,1993,false,498
+591,Honored,false,4788,false,
+592,Respected,false,8493,false,
+593,Admired,false,7418,false,
+594,Esteemed,false,9964,false,
+595,Revered,false,799,false,
+596,Venerated,false,1190,false,
+597,Worshipped,false,2234,false,
+598,Idolized,false,6568,false,
+599,Adulated,false,6837,false,158
+600,Flattered,false,7489,false,
+601,Honored truly,false,9623,false,
+602,Privileged,false,302,false,
+603,Blessed indeed,false,4992,false,
+604,Grateful,false,4764,false,
+605,Thankful,false,4249,false,
+606,Appreciative,false,9622,false,588
+607,Indebted,false,8707,false,68
+608,Obliged,false,7371,false,
+609,Beholden,false,8968,false,
+610,Gratified,false,9875,false,
+611,Pleased,false,5926,false,
+612,Delighted,false,1077,false,
+613,Thrilled,false,1271,false,
+614,Overjoyed,false,2581,false,470
+615,Ecstatic,false,3852,false,
+616,Elated,false,5463,false,
+617,Euphoric,false,1728,false,
+618,On cloud nine,false,7040,false,36
+619,In seventh heaven,false,7408,false,19
+620,Walk on air,false,9411,false,
+621,Floating,false,5682,false,
+622,Flying high,false,3285,false,419
+623,Soaring,false,2321,false,
+624,Gliding,false,7780,false,
+625,Cruising high,false,5634,false,
+626,Riding high,false,6058,false,614
+627,On top of the world,false,4048,false,
+628,Peak,false,336,false,46
+629,Summit,false,7831,false,
+630,Apex,false,3951,false,
+631,Zenith,false,207,false,
+632,Acme,false,3877,false,
+633,Pinnacle,false,4118,false,
+634,Climax,false,5139,false,
+635,Culmination,false,9550,false,
+636,High point,false,5658,false,
+637,Highlight,false,9277,false,
+638,Best moment,false,2662,false,63
+639,Greatest,false,3018,false,
+640,Ultimate,false,7359,false,
+641,Supreme,false,2466,false,
+642,Paramount,false,9078,false,
+643,Foremost,false,1262,false,
+644,Leading,false,1350,false,
+645,Top,false,5077,false,294
+646,First,false,4776,false,488
+647,Primary,false,1608,false,
+648,Main,false,6082,false,515
+649,Chief,false,7350,false,
+650,Principal,false,474,false,157
+651,Key,false,4804,false,
+652,Crucial,false,6509,false,
+653,Vital,false,3565,false,
+654,Essential,false,3193,false,584
+655,Necessary,false,3666,false,
+656,Required,false,5795,false,
+657,Needed,false,6266,false,
+658,Indispensable,false,5307,false,
+659,Mandatory,false,1389,false,629
+660,Obligatory,false,1384,false,2
+661,Compulsory,false,2014,false,
+662,Forced,false,2065,false,
+663,Coerced,false,507,false,
+664,Pressured,false,1474,false,
+665,Pushed,false,6024,false,448
+666,Driven,false,1078,false,534
+667,Motivated,false,2080,false,499
+668,Inspired,false,8078,false,
+669,Encouraged,false,3879,false,
+670,Uplifted,false,2102,false,
+671,Elevated,false,7579,false,306
+672,Raised,false,1471,false,
+673,Lifted,false,7833,false,
+674,Boosted,false,3140,false,564
+675,Enhanced,false,8790,false,
+676,Improved,false,2418,false,
+677,Upgraded,false,8842,false,
+678,Advanced,false,7916,false,
+679,Progressed,false,5,false,
+680,Developed,false,8433,false,
+681,Grown,false,9784,false,360
+682,Expanded,false,4216,false,
+683,Extended,false,4500,false,
+684,Stretched,false,2112,false,75
+685,Widened,false,5507,false,
+686,Broadened,false,3631,false,
+687,Opened,false,2469,false,
+688,Unfolded,false,7088,false,
+689,Revealed,false,1680,false,
+690,Disclosed,false,6313,false,577
+691,Exposed,false,4644,false,
+692,Uncovered,false,8895,false,
+693,Discovered,false,9304,false,
+694,Found,false,950,false,497
+695,Located,false,6296,false,
+696,Spotted,false,2868,false,
+697,Detected,false,3884,false,628
+698,Identified,false,9926,false,
+699,Recognized,false,8109,false,
+700,Noticed,false,9672,false,115
+701,Observed,false,4837,false,
+702,Watched,false,5270,false,
+703,Seen,false,5808,false,
+704,Viewed,false,8509,false,
+705,Looked at,false,5711,false,157
+706,Examined,false,4390,false,
+707,Inspected,false,8564,false,
+708,Scrutinized,false,7486,false,
+709,Studied,false,114,false,
+710,Analyzed,false,4810,false,
+711,Evaluated,false,3028,false,
+712,Assessed,false,6214,false,
+713,Appraised,false,2519,false,
+714,Judged,false,7623,false,
+715,Weighed,false,2297,false,
+716,Considered,false,5037,false,
+717,Contemplated,false,9970,false,
+718,Pondered,false,3678,false,
+719,Reflected,false,9285,false,
+720,Meditated,false,5362,false,
+721,Mused,false,4326,false,
+722,Thought,false,2026,false,
+723,Reasoned,false,8516,false,
+724,Logical,false,7242,false,
+725,Rational,false,1730,false,
+726,Sensible,false,5394,false,
+727,Practical,false,6228,false,195
+728,Realistic,false,7344,false,160
+729,Pragmatic,false,8262,false,413
+730,Down to earth,false,1918,false,
+731,Grounded,false,6558,false,
+732,Balanced,false,4306,false,
+733,Even,false,957,false,
+734,Level,false,8821,false,356
+735,Flat,false,7809,false,
+736,Smooth,false,7326,false,
+737,Polished,false,459,false,658
+738,Refined,false,2885,false,525
+739,Cultured,false,6315,false,
+740,Sophisticated,false,9132,false,
+741,Worldly,false,268,false,
+742,Experienced,false,9061,false,
+743,Seasoned,false,4164,false,
+744,Veteran,false,9718,false,
+745,Expert,false,1638,false,
+746,Master,false,3818,false,
+747,Guru,false,9228,false,616
+748,Authority,false,5384,false,253
+749,Specialist,false,6222,false,100
+750,Professional,false,3738,false,
+751,Skilled,false,8400,false,
+752,Talented,false,2764,false,
+753,Gifted,false,1874,false,131
+754,Blessed with talent,false,8788,false,
+755,Natural,false,2588,false,
+756,Innate,false,3011,false,
+757,Inborn,false,8724,false,689
+758,Inherent,false,9800,false,
+759,Intrinsic,false,9670,false,
+760,Built in,false,6228,false,726
+761,Baked in,false,4874,false,737
+762,Hardwired,false,2818,false,428
+763,Programmed,false,9663,false,627
+764,Coded,false,7608,false,57
+765,Encoded,false,5386,false,
+766,Decoded,false,3116,false,740
+767,Translated,false,216,false,
+768,Interpreted,false,7410,false,
+769,Explained,false,6915,false,311
+770,Clarified,false,769,false,
+771,Elucidated,false,9266,false,
+772,Illuminated,false,6859,false,
+773,Enlightened,false,9717,false,129
+774,Awakened,false,7594,false,
+775,Alert,false,3700,false,387
+776,Aware,false,5305,false,428
+777,Conscious,false,6764,false,66
+778,Mindful,false,5376,false,
+779,Attentive,false,6511,false,
+780,Observant,false,1419,false,
+781,Perceptive,false,5148,false,
+782,Insightful,false,3698,false,
+783,Wise,false,419,false,
+784,Sage,false,3786,false,
+785,Learned,false,9971,false,449
+786,Scholarly,false,4673,false,709
+787,Academic,false,6990,false,
+788,Intellectual,false,3661,false,165
+789,Brainy,false,6489,false,
+790,Smart,false,9621,false,
+791,Clever,false,3474,false,
+792,Bright,false,1982,false,364
+793,Sharp,false,1265,false,
+794,Keen,false,3093,false,
+795,Quick,false,288,false,330
+796,Fast,false,2183,false,
+797,Swift,false,9653,false,
+798,Rapid,false,8181,false,748
+799,Speedy,false,628,false,
+800,Hasty,false,5856,false,542
+801,Hurried,false,912,false,
+802,Rushed,false,6975,false,192
+803,Urgent,false,3724,false,18
+804,Emergency,false,6223,false,
+805,Critical,false,2609,false,
+806,Severe,false,4578,false,
+807,Serious,false,8193,false,
+808,Grave,false,7546,false,
+809,Solemn,false,1108,false,
+810,Earnest,false,4467,false,665
+811,Sincere,false,6513,false,
+812,Genuine,false,4122,false,
+813,Authentic,false,8220,false,407
+814,Real,false,5924,false,663
+815,Actual,false,4146,false,726
+816,Factual,false,3620,false,
+817,True to life,false,5045,false,
+818,Verifiable,false,7808,false,
+819,Proven fact,false,3531,false,
+820,Established truth,false,6083,false,
+821,Accepted,false,9332,false,455
+822,Acknowledged,false,7236,false,
+823,Admitted,false,3340,false,480
+824,Confessed,false,8922,false,589
+825,Owned up,false,52,false,133
+826,Revealed truth,false,8456,false,
+827,Disclosed fact,false,1362,false,
+828,Laid bare,false,4609,false,
+829,Exposed truth,false,5100,false,
+830,Unveiled,false,6944,false,539
+831,Unmasked,false,8834,false,
+832,Uncovered truth,false,9898,false,655
+833,Brought to light,false,1430,false,
+834,Come to light,false,1604,false,
+835,Emerged,false,9369,false,
+836,Surfaced,false,5947,false,
+837,Appeared,false,3074,false,
+838,Materialized,false,7586,false,
+839,Manifested,false,4686,false,
+840,Became visible,false,7405,false,
+841,Showed up,false,8863,false,
+842,Turned up,false,6090,false,134
+843,Arrived,false,8299,false,
+844,Reached,false,9516,false,
+845,Attained,false,9053,false,
+846,Achieved,false,9200,false,
+847,Accomplished,false,5818,false,
+848,Fulfilled,false,3804,false,
+849,Completed,false,5844,false,
+850,Concluded,false,5056,false,
+851,Ended,false,7016,false,
+852,Finished up,false,7542,false,
+853,Wrapped up,false,2461,false,
+854,Closed out,false,8028,false,
+855,Finalized,false,7560,false,345
+856,Sealed,false,4103,false,852
+857,Signed off,false,4102,false,
+858,Approved,false,2217,false,
+859,Accepted final,false,7949,false,
+860,Confirmed,false,6333,false,
+861,Validated,false,5156,false,
+862,Verified,false,3580,false,
+863,Certified,false,7336,false,
+864,Authenticated,false,4448,false,
+865,Legitimized,false,4776,false,
+866,Legalized,false,6278,false,630
+867,Sanctioned,false,7431,false,
+868,Authorized,false,6665,false,
+869,Permitted,false,1426,false,599
+870,Allowed,false,1606,false,
+871,Given permission,false,6409,false,675
+872,Green lit,false,7851,false,
+873,Cleared,false,7015,false,453
+874,Okayed,false,5174,false,
+875,Go ahead,false,1080,false,
+876,Proceed,false,284,false,
+877,Continue,false,8588,false,
+878,Carry on,false,1661,false,
+879,Keep going,false,1015,false,
+880,Don't stop,false,4756,false,
+881,Persist,false,1789,false,
+882,Persevere,false,5171,false,
+883,Endure,false,7854,false,
+884,Withstand,false,961,false,
+885,Weather it,false,3815,false,
+886,Survive,false,2947,false,
+887,Overcome,false,6264,false,
+888,Conquer,false,3598,false,
+889,Defeat,false,5833,false,646
+890,Beat,false,7299,false,4
+891,Win,false,6147,false,261
+892,Triumph,false,5334,false,
+893,Prevail,false,5667,false,
+894,Succeed,false,1304,false,
+895,Prosper,false,8189,false,
+896,Thrive,false,6486,false,394
+897,Flourish,false,3915,false,516
+898,Bloom,false,7645,false,
+899,Blossom,false,8935,false,
+900,Grow strong,false,8344,false,
+901,Develop well,false,4865,false,
+902,Mature,false,8837,false,
+903,Ripen,false,39,false,
+904,Come of age,false,424,false,
+905,Reach maturity,false,631,false,573
+906,Full grown,false,1876,false,116
+907,Adult,false,5505,false,
+908,Grown up,false,4461,false,
+909,Fully formed,false,2550,false,
+910,Complete being,false,2943,false,
+911,Whole,false,1603,false,
+912,Entire,false,3807,false,
+913,Total,false,9934,false,130
+914,Full,false,5777,false,
+915,Filled,false,8556,false,
+916,Stuffed,false,8342,false,
+917,Packed,false,8083,false,715
+918,Jammed,false,8080,false,576
+919,Crammed,false,9134,false,865
+920,Crowded,false,2260,false,77
+921,Busy,false,6944,false,
+922,Swamped,false,8330,false,723
+923,Overwhelmed,false,1703,false,
+924,Inundated,false,6292,false,
+925,Flooded,false,2099,false,
+926,Buried,false,5246,false,276
+927,Snowed under,false,8956,false,152
+928,Overloaded,false,9488,false,
+929,Overworked,false,1884,false,
+930,Stressed,false,212,false,
+931,Pressured heavily,false,8155,false,
+932,Under pressure,false,434,false,
+933,Strained,false,600,false,
+934,Tense,false,9045,false,
+935,Tight,false,6553,false,823
+936,Stretched thin,false,7176,false,
+937,Spread thin,false,8667,false,
+938,Stretched out,false,9907,false,
+939,Extended far,false,5965,false,352
+940,Reached limit,false,4016,false,436
+941,At capacity,false,573,false,173
+942,Maxed out,false,4770,false,
+943,Full capacity,false,9734,false,155
+944,No room,false,2262,false,39
+945,No space,false,4311,false,
+946,No vacancy,false,5310,false,
+947,Sold out,false,8259,false,34
+948,Booked,false,1040,false,
+949,Reserved,false,3001,false,
+950,Taken,false,7514,false,
+951,Claimed,false,2391,false,
+952,Occupied,false,8703,false,228
+953,In use,false,1885,false,
+954,Engaged,false,1951,false,
+955,Busy line,false,9336,false,323
+956,On call,false,7707,false,
+957,In meeting,false,3933,false,
+958,Do not disturb,false,4003,false,
+959,DND,false,3859,false,
+960,Away,false,4485,false,419
+961,BRB,false,2189,false,
+962,Back soon,false,7675,false,806
+963,Returning,false,8636,false,
+964,Be right back,false,6063,false,
+965,Moment please,false,5601,false,743
+966,Just a sec,false,3508,false,202
+967,One moment,false,6360,false,
+968,Two seconds,false,7461,false,757
+969,Almost ready,false,9948,false,244
+970,Getting there,false,2012,false,350
+971,Working on it now,false,3178,false,
+972,In the middle,false,273,false,233
+973,Processing,false,9350,false,
+974,Loading,false,1226,false,
+975,Buffering,false,617,false,
+976,Downloading,false,4995,false,761
+977,Uploading,false,4241,false,121
+978,Syncing,false,7271,false,302
+979,Updating,false,8739,false,
+980,Refreshing,false,8270,false,
+981,Reloading,false,5705,false,
+982,Restarting,false,1612,false,
+983,Rebooting,false,813,false,24
+984,Starting over,false,1042,false,
+985,Fresh start,false,7163,false,
+986,Clean slate,false,5548,false,
+987,New beginning,false,2324,false,917
+988,Blank page,false,1978,false,
+989,White canvas,false,872,false,420
+990,Empty space,false,9227,false,
+991,Void,false,7806,false,233
+992,Nothing,false,8151,false,478
+993,Zero,false,5138,false,
+994,Nil,false,1201,false,577
+995,Null,false,9600,false,744
+996,Void space,false,2572,false,
+997,Empty,false,5760,false,977
+998,Blank,false,1356,false,
+999,Hollow,false,9147,false,
+1000,Bare,false,5807,false,

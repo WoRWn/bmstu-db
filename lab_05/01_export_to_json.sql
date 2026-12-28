@@ -1,0 +1,1 @@
+\copy (SELECT JSON_AGG(JSON_BUILD_OBJECT('id', user_id, 'name', username, 'email', email, 'bio', bio, 'last_seen', last_seen)) FROM users) TO '/tmp/users.json'
